@@ -1,0 +1,709 @@
+* {
+	box-sizing: border-box;
+	padding: 0px;
+	margin: 0px;
+}
+
+.navbar{
+	width: 1280px;
+	margin-left: -20px;
+    justify-content: space-around;
+    background-color: chocolate;
+	color:white;
+	padding-top: 10px;
+	position: fixed;
+}
+.nav-item{
+	margin: 10px;
+}
+.header{
+	background-color: chocolate;
+}
+ .navbar-brand img{
+  margin-right: 10px;
+  border-radius: 10px;
+  margin-left: 20px;
+} 
+.d-flex input {
+	width: 190px;
+	margin-top: -10px;
+}
+.middlepart{
+	width: 100%;
+	
+}
+.middlepart1{ 
+	margin: 5px 10px;
+	padding: 10px; 	
+}
+.middlepart1 img{
+	height: 230px;
+	width: 230px;
+}
+
+.wrapper img{
+	height: 250px;
+	width: 250px;
+}
+.col-md-12 h1{
+	font-family:Georgia, 'Times New Roman', Times, serif;
+	font-size: 60px;
+	font-style: italic;
+	margin-bottom: 50px;
+	align-items: center;
+	justify-content: center;
+	color:orange;
+	display: flex;
+
+}
+.col-md-12 span{
+	color: #000;
+}
+.card {
+	width: 200px;
+	height: 200px;
+    position: relative; 
+    display: flex; 
+	justify-content: center;
+	align-items: center;
+	padding:0px;
+	perspective: 2500px;
+    cursor: pointer; 
+	border-radius: 30px; 
+	margin-bottom: 40px;
+    display: flex;
+}
+
+.cover-image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.wrapper {
+	transition: all 0.5s;
+	position: absolute;
+	width: 100%;
+	z-index: -1;
+	background: #000;
+	border-radius: 30px;
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.wrapper img {
+	border-radius: 30px;
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.card:hover .wrapper {
+	transform: perspective(900px) translateY(-5%) rotateX(25deg) translateZ(0);
+	box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+	-webkit-box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+	-moz-box-shadow: 2px 35px 32px -8px rgba(0, 0, 0, 0.75);
+}
+
+.wrapper::before,
+.wrapper::after {
+	content: "";
+	opacity: 0;
+	width: 100%;
+	height: 80px;
+	transition: all 0.5s;
+	border-radius: 30px;
+	position: absolute;
+	left: 0;
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+.wrapper::before {
+	top: 0;
+	height: 100%;
+	background-image: linear-gradient(to top,transparent 46%,rgba(12, 13, 19, 0.5) 68%,rgba(12, 13, 19) 97%);
+}
+
+.wrapper::after {
+	bottom: 0;
+	opacity: 1;
+	background-image: linear-gradient(to bottom,transparent 46%,rgba(12, 13, 19, 0.5) 68%,rgba(12, 13, 19) 97%);
+}
+
+.card:hover .wrapper::before,
+.wrapper::after {
+	opacity: 1;
+}
+
+.card:hover .wrapper::after {
+	height: 120px;
+}
+
+.logo {
+	width: 100%;
+	transition: transform 0.5s;
+	position: absolute;
+    bottom: 10px;
+}
+
+.card:hover .logo {
+	transform: translate3d(0%, -50px, 100px);
+}
+
+.card:hover .cover-image {
+    opacity: 0.3;
+}
+
+.character {
+	width: 100%;
+	opacity: 0;
+	transition: all 0.5s;
+	filter: drop-shadow(2px 2px 2px #000);
+	position: absolute;
+	z-index: -1;
+}
+
+.card:hover .character {
+	opacity: 1;
+	transform: translate3d(5%, -20%, 670px);
+}
+.selection{
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	margin: 20px;
+	margin-top: 50px;
+}
+.about img{
+	margin-top: 50px;
+    height: 350px;
+    width: 600px;
+	border-radius: 30px 0 30px 0;
+}
+.about1 p{
+	justify-content: center;
+	font-style: italic;
+	margin: 20px;
+	text-align: justify;
+	font-size: 20px;
+	color: black;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.about1 h1{
+   justify-content: center;
+   font-style: italic;
+   text-align: justify;
+   color: black;
+   font-size: 60px;
+   font-family:Georgia, 'Times New Roman', Times, serif ;
+}
+.about1 span{
+	color:orange;
+}
+.container h1{
+text-align: center;
+justify-content: center;
+font-size: 50px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: #000;
+font-style: italic;
+}
+.container span{
+	color: orange;
+}
+.container{
+	margin-top: 80px;
+}
+.footerpart{
+	display: flex;
+	padding: 10px;
+	justify-content: space-around; 
+	align-items: center;
+	background-color: maroon;
+	margin-top: 10px;
+}
+
+.contact{
+	display: grid;
+	padding: 10px;
+	margin: 10px;
+	
+}
+.contact h1{
+	font-size: 30px;
+	margin: 10px;
+	color: orange;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contact a{
+	text-decoration: none;
+	padding: 15px;
+	color: white;
+}
+.contact a:hover{
+	color: cyan;
+}
+
+.contact1{
+	display: grid;
+	padding: 10px;
+	margin: 10px;
+	
+}
+.contact1 h1{
+	font-size: 30px;
+	margin: 10px;
+	color: orange;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contact1 a{
+	text-decoration: none;
+	padding: 15px;
+	color: white;
+}
+.contact1 a:hover{
+	color: cyan;
+}
+.contact2{
+	display: grid;
+	padding: 10px;
+	margin: 10px;
+	
+}
+.contact2 h1{
+	font-size: 30px;
+	margin: 10px;
+	margin-top: 70px;
+	color: orange;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contact2 a{
+	text-decoration: none;
+	padding: 15px;
+	color: white;
+}
+.contact2 a:hover{
+	color: cyan;
+
+}
+.contact3{
+    margin-top: 50px;
+}
+
+/* //payment css */
+.pay1 h1{
+margin: 20px;
+color:orange;
+text-align: center;
+font-size: 30px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.pay1 h3{
+font-size: 20px;
+margin: 10px;
+margin-left: 20px;
+}
+.pay1 h4{
+font-size: 20px;
+margin: 10px;
+margin-left: 20px;
+}
+.pay1 p{
+	margin: 20px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-style: initial;
+	text-align: justify;
+}
+.back{
+	margin: 30px;
+}
+/* //refund css */
+.refund h1{
+color: orange;
+font-size: 30px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+text-align: center;
+justify-content: center;
+margin: 20px;
+}
+.refund p{
+	padding: 10px;
+	margin: 10px;
+	text-align: justify;
+	font-size: 20px;
+	font-style: initial;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* //privacy css */
+.privacy h1{
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 30px;
+	color: orange;
+	text-align: center;
+	margin: 30px;
+
+}
+.privacy h5{
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 20px;
+    margin: 10px;
+}
+.privacy p{
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 15px;
+	margin: 15px;
+	font-size: 15px;
+	text-align: justify;
+	font-style: initial;
+}
+/* //terms css */ 
+.terms h1{
+	color: orange;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 30px;
+	text-align: center;
+	margin: 20px;	
+}
+.terms h5{
+	margin: 10px;
+	margin-left: 10px;
+	font-size: 20px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.terms p{
+	text-align: justify;
+	padding: 15px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	margin: 10px;
+	font-style: initial;
+}
+
+/* Login pages*/ 
+.for1{
+	color: white;
+	padding: 10px;
+	margin:50px;
+	margin-left: 450px;
+	margin-top: 100px;
+	border-color: blue;
+	display: inline-block;
+	border-radius: 20px;
+}
+.for1 h1{
+	align-items: center;
+	text-align: center;
+	margin-bottom: 10px;
+	font-family:Georgia, 'Times New Roman', Times, serif ;
+	color: black;
+}
+.for1 input{
+	padding: 5px;
+	margin: 10px;
+	width: 300px;
+	border-radius: 10px;
+	background: transparent;
+	color: white;
+	border-color: black;
+	
+}
+.for1 button{
+	padding:5px;
+	width: 90px;
+	height:40px;
+    border: solid 2p white;
+	align-items: center;
+	justify-items: center;
+	background-color: rgb(5, 237, 36);
+	color: white;
+	border-radius: 10px;
+}
+ /* /// background video  css */
+ 
+#myVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover; 
+  z-index: -1;
+}
+
+/* //delivery css */
+
+.Deliverys{
+	width: 500px;
+	padding: 30px;
+	padding-left:50px;
+    margin: 60px;
+	margin-left: 400px; 
+	border: double 3px black;
+	background-color: white;
+	border-radius: 10px;
+}
+.Deliverys h1{
+	text-align: center;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-style: italic;
+	margin-bottom: 20px;
+}
+.Deliverys label{
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	padding-bottom: 15px;
+}
+.Deliverys input{
+	width: 300px;
+	height: 30px;
+	border-radius: 10px;
+	border:none;
+	background: transparent;
+
+}
+.dbutton{
+	color: #000;
+	width: 80px;
+	height: 30px;
+    border-radius: 10px;
+	background-color: skyblue;
+ }
+
+ @media screen and (max-width: 480px) {
+  .navbar {
+    width: 100%;
+    flex-direction: column;
+    padding: 10px 0;
+    text-align: center;
+    position: relative;
+  }
+
+  .nav-item {
+    margin: 5px 0;
+  }
+
+  .navbar-brand img {
+    width: 80px;
+    margin: 5px auto;
+  }
+
+  .d-flex input {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .middlepart1 img,
+  .wrapper img {
+    width: 100%;
+    height: auto;
+  }
+
+  .selection {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .about img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+  }
+
+  .about1 h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .about1 p {
+    font-size: 16px;
+    text-align: justify;
+  }
+
+  .container h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .card {
+    width: 90%;
+    height: auto;
+    flex-direction: column;
+  }
+
+  .footerpart {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contact,
+  .contact1,
+  .contact2 {
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact2 h1 {
+    margin-top: 20px;
+  }
+
+  .for1 {
+    margin: 30px auto;
+    width: 90%;
+    padding: 20px;
+  }
+
+  .for1 input {
+    width: 100%;
+  }
+
+  .Deliverys {
+    width: 90%;
+    margin: 20px auto;
+    padding-left: 20px;
+  }
+
+  .Deliverys input {
+    width: 100%;
+  }
+
+  .pay1 h1,
+  .refund h1,
+  .privacy h1,
+  .terms h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .pay1 p,
+  .refund p,
+  .privacy p,
+  .terms p {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+	
+	/* Navbar */
+	.navbar {
+		width: 100%;
+		margin-left: 0;
+		flex-direction: column;
+		align-items: center;
+		position: static;
+	}
+
+	.nav-item {
+		margin: 5px 0;
+	}
+
+	.d-flex input {
+		width: 150px;
+		margin-top: 5px;
+	}
+
+	.navbar-brand img {
+		margin-left: 0;
+		width: 100px;
+	}
+
+	/* Middle Section */
+	.middlepart1 img,
+	.wrapper img {
+		width: 100%;
+		height: auto;
+	}
+
+	.col-md-12 h1 {
+		font-size: 32px;
+		text-align: center;
+	}
+
+	.card {
+		width: 90%;
+		height: auto;
+		flex-direction: column;
+		margin: 20px auto;
+	}
+
+	.logo, .character {
+		position: relative;
+		bottom: 0;
+		transform: none !important;
+	}
+
+	/* About Section */
+	.selection {
+		flex-direction: column;
+	}
+
+	.about img {
+		width: 100%;
+		height: auto;
+	}
+
+	.about1 h1 {
+		font-size: 30px;
+		text-align: center;
+	}
+
+	.about1 p {
+		font-size: 16px;
+	}
+
+	/* Footer */
+	.footerpart {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.contact, .contact1, .contact2 {
+		margin: 0;
+	}
+
+	.contact2 h1 {
+		margin-top: 20px;
+	}
+
+	/* Delivery Form */
+	.Deliverys {
+		width: 90%;
+		margin: 20px auto;
+		padding: 20px;
+	}
+
+	.Deliverys input {
+		width: 100%;
+	}
+
+	/* Login Form */
+	.for1 {
+		width: 90%;
+		margin: 50px auto;
+	}
+
+	.for1 input {
+		width: 100%;
+	}
+
+	/* Privacy, Terms, Refund, Payment */
+	.privacy h1,
+	.terms h1,
+	.refund h1,
+	.pay1 h1 {
+		font-size: 24px;
+	}
+
+	.privacy h5,
+	.terms h5,
+	.pay1 h3,
+	.pay1 h4 {
+		font-size: 16px;
+	}
+
+	.privacy p,
+	.refund p,
+	.pay1 p,
+	.terms p {
+		font-size: 14px;
+	}
+}
